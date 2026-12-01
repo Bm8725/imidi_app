@@ -23,7 +23,7 @@ import { Analytics } from '@vercel/analytics/react';
 import { SessionTracker } from "@/lib/session-tracker";
 import AirLinkLauncher from "@/components/AirLinkLauncher";
 import PWA from "@/components/PWA";
-import Analytics from '@/components/Analytics'
+import SiteAnalytics from '@/components/Analytics'
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -93,7 +93,7 @@ export default function RootLayout({
         <CookieBanner />
         <MetaAuthListener />
         <Analytics />
-        <Analytics/>  {/** google analytics */}
+        <SiteAnalytics />  {/** google analytics */}
        {/* <AirLinkLauncher /> */}  
       
          <AIChatWidget />
